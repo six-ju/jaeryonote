@@ -1,5 +1,17 @@
 [
  {
+  "rcpNo": "20261130000749",
+  "market": "KOSPI",
+  "company": "휴니드테크놀러지스",
+  "report": "주요사항보고서(자기주식취득신탁계약체결결정)",
+  "stockCode": null,
+  "at": "2026-11-30T02:55:00.000Z",
+  "category": "buyback",
+  "label": "자사주 취득",
+  "tone": "good",
+  "corrected": false
+ },
+ {
   "rcpNo": "20261127900944",
   "market": "KOSDAQ",
   "company": "금양그린파워",
