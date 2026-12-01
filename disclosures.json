@@ -1,5 +1,65 @@
 [
  {
+  "rcpNo": "20261201900264",
+  "market": "KOSDAQ",
+  "company": "앱클론",
+  "report": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+  "stockCode": null,
+  "at": "2026-12-01T01:24:00.000Z",
+  "category": "contract",
+  "label": "공급계약",
+  "tone": "good",
+  "corrected": true
+ },
+ {
+  "rcpNo": "20261201800244",
+  "market": "KOSPI",
+  "company": "씨케이솔루션",
+  "report": "최대주주등소유주식변동신고서",
+  "stockCode": null,
+  "at": "2026-12-01T00:49:00.000Z",
+  "category": "insider",
+  "label": "임원·주요주주 지분",
+  "tone": "info",
+  "corrected": false
+ },
+ {
+  "rcpNo": "20261201900231",
+  "market": "KOSDAQ",
+  "company": "AP위성",
+  "report": "단일판매ㆍ공급계약체결",
+  "stockCode": null,
+  "at": "2026-12-01T00:39:00.000Z",
+  "category": "contract",
+  "label": "공급계약",
+  "tone": "good",
+  "corrected": false
+ },
+ {
+  "rcpNo": "20261201900212",
+  "market": "KOSDAQ",
+  "company": "세미파이브",
+  "report": "단일판매ㆍ공급계약체결",
+  "stockCode": null,
+  "at": "2026-12-01T00:39:00.000Z",
+  "category": "contract",
+  "label": "공급계약",
+  "tone": "good",
+  "corrected": false
+ },
+ {
+  "rcpNo": "20261201800196",
+  "market": "KOSPI",
+  "company": "삼성중공업",
+  "report": "단일판매ㆍ공급계약체결",
+  "stockCode": null,
+  "at": "2026-12-01T00:06:00.000Z",
+  "category": "contract",
+  "label": "공급계약",
+  "tone": "good",
+  "corrected": false
+ },
+ {
   "rcpNo": "20261130001586",
   "market": "KOSPI",
   "company": "프리티",
