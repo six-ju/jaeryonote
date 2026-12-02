@@ -1,5 +1,53 @@
 [
  {
+  "rcpNo": "20261202000031",
+  "market": "KOSDAQ",
+  "company": "포인트모바일",
+  "report": "주요사항보고서(자기주식취득신탁계약체결결정)",
+  "stockCode": null,
+  "at": "2026-12-02T01:30:00.000Z",
+  "category": "buyback",
+  "label": "자사주 취득",
+  "tone": "good",
+  "corrected": false
+ },
+ {
+  "rcpNo": "20261202900096",
+  "market": "KOSDAQ",
+  "company": "아이엘",
+  "report": "단일판매ㆍ공급계약체결",
+  "stockCode": null,
+  "at": "2026-12-02T01:28:00.000Z",
+  "category": "contract",
+  "label": "공급계약",
+  "tone": "good",
+  "corrected": false
+ },
+ {
+  "rcpNo": "20261202900073",
+  "market": "KOSDAQ",
+  "company": "KZ정밀",
+  "report": "현금ㆍ현물배당결정",
+  "stockCode": null,
+  "at": "2026-12-02T01:13:00.000Z",
+  "category": "dividend",
+  "label": "배당",
+  "tone": "good",
+  "corrected": false
+ },
+ {
+  "rcpNo": "20261202800076",
+  "market": "KOSPI",
+  "company": "티비에이치글로벌",
+  "report": "최대주주등소유주식변동신고서",
+  "stockCode": null,
+  "at": "2026-12-02T00:48:00.000Z",
+  "category": "insider",
+  "label": "임원·주요주주 지분",
+  "tone": "info",
+  "corrected": false
+ },
+ {
   "rcpNo": "20261201000440",
   "market": "KOSPI",
   "company": "엘앤에프",
