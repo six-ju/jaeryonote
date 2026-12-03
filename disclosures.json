@@ -1,5 +1,65 @@
 [
  {
+  "rcpNo": "20261203800478",
+  "market": "KOSPI",
+  "company": "코웨이",
+  "report": "최대주주등소유주식변동신고서",
+  "stockCode": null,
+  "at": "2026-12-03T06:50:00.000Z",
+  "category": "insider",
+  "label": "임원·주요주주 지분",
+  "tone": "info",
+  "corrected": false
+ },
+ {
+  "rcpNo": "20261203000263",
+  "market": "KOSDAQ",
+  "company": "MSDI",
+  "report": "[기재정정]주요사항보고서(전환사채권발행결정)",
+  "stockCode": null,
+  "at": "2026-12-03T06:20:00.000Z",
+  "category": "bond",
+  "label": "전환사채 등",
+  "tone": "warn",
+  "corrected": true
+ },
+ {
+  "rcpNo": "20261203800415",
+  "market": "KOSPI",
+  "company": "영흥",
+  "report": "최대주주등소유주식변동신고서",
+  "stockCode": null,
+  "at": "2026-12-03T06:13:00.000Z",
+  "category": "insider",
+  "label": "임원·주요주주 지분",
+  "tone": "info",
+  "corrected": false
+ },
+ {
+  "rcpNo": "20261203900382",
+  "market": "KOSDAQ",
+  "company": "윈하이텍",
+  "report": "단일판매ㆍ공급계약해지",
+  "stockCode": null,
+  "at": "2026-12-03T05:55:00.000Z",
+  "category": "contract",
+  "label": "공급계약",
+  "tone": "good",
+  "corrected": false
+ },
+ {
+  "rcpNo": "20261203800376",
+  "market": "KOSPI",
+  "company": "샘표",
+  "report": "[기재정정]주요사항보고서(회사합병결정) (자회사의 주요경영사항)",
+  "stockCode": null,
+  "at": "2026-12-03T05:52:00.000Z",
+  "category": "mna",
+  "label": "인수·합병",
+  "tone": "info",
+  "corrected": true
+ },
+ {
   "rcpNo": "20261202000031",
   "market": "KOSDAQ",
   "company": "포인트모바일",
