@@ -1,5 +1,53 @@
 [
  {
+  "rcpNo": "20261208000041",
+  "market": "KOSDAQ",
+  "company": "파이온엑스",
+  "report": "[기재정정]주요사항보고서(유상증자결정)",
+  "stockCode": null,
+  "at": "2026-12-08T01:30:00.000Z",
+  "category": "rights",
+  "label": "유상증자",
+  "tone": "warn",
+  "corrected": true
+ },
+ {
+  "rcpNo": "20261208900080",
+  "market": "KOSDAQ",
+  "company": "라이콤",
+  "report": "단일판매ㆍ공급계약체결",
+  "stockCode": null,
+  "at": "2026-12-08T01:06:00.000Z",
+  "category": "contract",
+  "label": "공급계약",
+  "tone": "good",
+  "corrected": false
+ },
+ {
+  "rcpNo": "20261208800100",
+  "market": "KOSPI",
+  "company": "남광토건",
+  "report": "[기재정정]단일판매ㆍ공급계약체결",
+  "stockCode": null,
+  "at": "2026-12-08T00:56:00.000Z",
+  "category": "contract",
+  "label": "공급계약",
+  "tone": "good",
+  "corrected": true
+ },
+ {
+  "rcpNo": "20261208800001",
+  "market": "KOSPI",
+  "company": "LIG디펜스앤에어로스페이스",
+  "report": "단일판매ㆍ공급계약체결(자율공시)",
+  "stockCode": null,
+  "at": "2026-12-07T22:31:00.000Z",
+  "category": "contract",
+  "label": "공급계약",
+  "tone": "good",
+  "corrected": false
+ },
+ {
   "rcpNo": "20261207000227",
   "market": "KOSDAQ",
   "company": "서울전자통신",
