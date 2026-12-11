@@ -1,12 +1,10 @@
 {
- "lastRun": "2026-12-10T15:28:04.111Z",
- "errors": {
-  "dart": "fetch failed"
- },
+ "lastRun": "2026-12-11T09:04:52.563Z",
+ "errors": {},
  "dart": {
-  "at": "2026-12-10T14:03:10.107Z",
-  "fetched": 35,
-  "kept": 335,
+  "at": "2026-12-11T09:04:52.563Z",
+  "fetched": 44,
+  "kept": 350,
   "source": "RSS"
  }
 }
