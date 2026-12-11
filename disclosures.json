@@ -1,5 +1,77 @@
 [
  {
+  "rcpNo": "20261211901387",
+  "market": "KOSDAQ",
+  "company": "에스아이리소스",
+  "report": "불성실공시법인지정예고 (공시번복)",
+  "stockCode": null,
+  "at": "2026-12-11T09:24:00.000Z",
+  "category": "risk",
+  "label": "거래정지·관리",
+  "tone": "warn",
+  "corrected": false
+ },
+ {
+  "rcpNo": "20261211901379",
+  "market": "KOSDAQ",
+  "company": "폴라리스우노",
+  "report": "타법인주식및출자증권취득결정",
+  "stockCode": null,
+  "at": "2026-12-11T09:19:00.000Z",
+  "category": "mna",
+  "label": "인수·합병",
+  "tone": "info",
+  "corrected": false
+ },
+ {
+  "rcpNo": "20261211000692",
+  "market": "KOSDAQ",
+  "company": "TS트릴리온",
+  "report": "주요사항보고서(유상증자결정)",
+  "stockCode": null,
+  "at": "2026-12-11T09:19:00.000Z",
+  "category": "rights",
+  "label": "유상증자",
+  "tone": "warn",
+  "corrected": false
+ },
+ {
+  "rcpNo": "20261211901326",
+  "market": "KOSDAQ",
+  "company": "TS트릴리온",
+  "report": "최대주주인명목회사·조합등의최대주주변경",
+  "stockCode": null,
+  "at": "2026-12-11T09:11:00.000Z",
+  "category": "control",
+  "label": "최대주주 변경",
+  "tone": "info",
+  "corrected": false
+ },
+ {
+  "rcpNo": "20261211801339",
+  "market": "KOSPI",
+  "company": "대우건설",
+  "report": "단일판매ㆍ공급계약체결",
+  "stockCode": null,
+  "at": "2026-12-11T09:10:00.000Z",
+  "category": "contract",
+  "label": "공급계약",
+  "tone": "good",
+  "corrected": false
+ },
+ {
+  "rcpNo": "20261211801376",
+  "market": "KOSPI",
+  "company": "동성제약",
+  "report": "[기재정정]단일판매ㆍ공급계약체결",
+  "stockCode": null,
+  "at": "2026-12-11T09:09:00.000Z",
+  "category": "contract",
+  "label": "공급계약",
+  "tone": "good",
+  "corrected": true
+ },
+ {
   "rcpNo": "20261211901354",
   "market": "KOSDAQ",
   "company": "비츠로시스",
