@@ -1,5 +1,17 @@
 [
  {
+  "rcpNo": "20261211901431",
+  "market": "KOSDAQ",
+  "company": "CG인바이츠",
+  "report": "최대주주변경을수반하는주식담보제공계약체결",
+  "stockCode": null,
+  "at": "2026-12-11T11:30:00.000Z",
+  "category": "control",
+  "label": "최대주주 변경",
+  "tone": "info",
+  "corrected": false
+ },
+ {
   "rcpNo": "20261211901387",
   "market": "KOSDAQ",
   "company": "에스아이리소스",
