@@ -1,5 +1,65 @@
 [
  {
+  "rcpNo": "20261214000318",
+  "market": "KOSDAQ",
+  "company": "젬백스",
+  "report": "주요사항보고서(유상증자결정)",
+  "stockCode": null,
+  "at": "2026-12-14T07:19:00.000Z",
+  "category": "rights",
+  "label": "유상증자",
+  "tone": "warn",
+  "corrected": false
+ },
+ {
+  "rcpNo": "20261214800887",
+  "market": "KOSPI",
+  "company": "에넥스",
+  "report": "최대주주등소유주식변동신고서",
+  "stockCode": null,
+  "at": "2026-12-14T07:18:00.000Z",
+  "category": "insider",
+  "label": "임원·주요주주 지분",
+  "tone": "info",
+  "corrected": false
+ },
+ {
+  "rcpNo": "20261214800841",
+  "market": "KOSPI",
+  "company": "한국항공우주",
+  "report": "[기재정정]단일판매ㆍ공급계약체결",
+  "stockCode": null,
+  "at": "2026-12-14T07:18:00.000Z",
+  "category": "contract",
+  "label": "공급계약",
+  "tone": "good",
+  "corrected": true
+ },
+ {
+  "rcpNo": "20261214000314",
+  "market": "KOSPI",
+  "company": "프리티",
+  "report": "주요사항보고서(유상증자결정)",
+  "stockCode": null,
+  "at": "2026-12-14T07:18:00.000Z",
+  "category": "rights",
+  "label": "유상증자",
+  "tone": "warn",
+  "corrected": false
+ },
+ {
+  "rcpNo": "20261214000315",
+  "market": "KOSDAQ",
+  "company": "MDS테크",
+  "report": "주요사항보고서(유상증자결정)",
+  "stockCode": null,
+  "at": "2026-12-14T07:15:00.000Z",
+  "category": "rights",
+  "label": "유상증자",
+  "tone": "warn",
+  "corrected": false
+ },
+ {
   "rcpNo": "20261211901431",
   "market": "KOSDAQ",
   "company": "CG인바이츠",
