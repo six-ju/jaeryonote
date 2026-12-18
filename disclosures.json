@@ -1,5 +1,29 @@
 [
  {
+  "rcpNo": "20261218800383",
+  "market": "KOSPI",
+  "company": "HD한국조선해양",
+  "report": "[기재정정]단일판매ㆍ공급계약체결 (자회사의 주요경영사항)",
+  "stockCode": null,
+  "at": "2026-12-18T04:47:00.000Z",
+  "category": "contract",
+  "label": "공급계약",
+  "tone": "good",
+  "corrected": true
+ },
+ {
+  "rcpNo": "20261218800386",
+  "market": "KOSPI",
+  "company": "제이에스코퍼레이션",
+  "report": "최대주주등소유주식변동신고서",
+  "stockCode": null,
+  "at": "2026-12-18T04:45:00.000Z",
+  "category": "insider",
+  "label": "임원·주요주주 지분",
+  "tone": "info",
+  "corrected": false
+ },
+ {
   "rcpNo": "20261218800375",
   "market": "KOSPI",
   "company": "HD현대중공업",
