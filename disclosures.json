@@ -1,5 +1,65 @@
 [
  {
+  "rcpNo": "20261222800413",
+  "market": "KOSPI",
+  "company": "남광토건",
+  "report": "[기재정정]단일판매ㆍ공급계약체결",
+  "stockCode": null,
+  "at": "2026-12-22T05:58:00.000Z",
+  "category": "contract",
+  "label": "공급계약",
+  "tone": "good",
+  "corrected": true
+ },
+ {
+  "rcpNo": "20261222800404",
+  "market": "KOSPI",
+  "company": "HJ중공업",
+  "report": "단일판매ㆍ공급계약체결",
+  "stockCode": null,
+  "at": "2026-12-22T05:52:00.000Z",
+  "category": "contract",
+  "label": "공급계약",
+  "tone": "good",
+  "corrected": false
+ },
+ {
+  "rcpNo": "20261222000335",
+  "market": "KOSPI",
+  "company": "MH머트리얼즈",
+  "report": "주요사항보고서(자기주식취득결정)",
+  "stockCode": null,
+  "at": "2026-12-22T05:44:00.000Z",
+  "category": "buyback",
+  "label": "자사주 취득",
+  "tone": "good",
+  "corrected": false
+ },
+ {
+  "rcpNo": "20261222900370",
+  "market": "KOSDAQ",
+  "company": "동신건설",
+  "report": "[기재정정]단일판매ㆍ공급계약체결",
+  "stockCode": null,
+  "at": "2026-12-22T05:42:00.000Z",
+  "category": "contract",
+  "label": "공급계약",
+  "tone": "good",
+  "corrected": true
+ },
+ {
+  "rcpNo": "20261222800380",
+  "market": "KOSPI",
+  "company": "GS",
+  "report": "최대주주등소유주식변동신고서",
+  "stockCode": null,
+  "at": "2026-12-22T05:29:00.000Z",
+  "category": "insider",
+  "label": "임원·주요주주 지분",
+  "tone": "info",
+  "corrected": false
+ },
+ {
   "rcpNo": "20261222800207",
   "market": "KOSPI",
   "company": "한신공영",
