@@ -1,5 +1,41 @@
 [
  {
+  "rcpNo": "20261223900342",
+  "market": "KOSDAQ",
+  "company": "엘오티베큠",
+  "report": "[기재정정]타법인주식및출자증권취득결정",
+  "stockCode": null,
+  "at": "2026-12-23T05:30:00.000Z",
+  "category": "mna",
+  "label": "인수·합병",
+  "tone": "info",
+  "corrected": true
+ },
+ {
+  "rcpNo": "20261223900358",
+  "market": "KOSDAQ",
+  "company": "에이치엔에스하이텍",
+  "report": "현금ㆍ현물배당결정",
+  "stockCode": null,
+  "at": "2026-12-23T05:29:00.000Z",
+  "category": "dividend",
+  "label": "배당",
+  "tone": "good",
+  "corrected": false
+ },
+ {
+  "rcpNo": "20261223900331",
+  "market": "KOSDAQ",
+  "company": "프럼파스트",
+  "report": "현금ㆍ현물배당결정",
+  "stockCode": null,
+  "at": "2026-12-23T05:28:00.000Z",
+  "category": "dividend",
+  "label": "배당",
+  "tone": "good",
+  "corrected": false
+ },
+ {
   "rcpNo": "20261223900339",
   "market": "KOSDAQ",
   "company": "유니테스트",
