@@ -1,5 +1,17 @@
 [
  {
+  "rcpNo": "20261224000001",
+  "market": "KOSDAQ",
+  "company": "에스텍",
+  "report": "공개매수신고서",
+  "stockCode": null,
+  "at": "2026-12-23T22:43:00.000Z",
+  "category": "tender",
+  "label": "공개매수",
+  "tone": "good",
+  "corrected": false
+ },
+ {
   "rcpNo": "20261223900904",
   "market": "KOSDAQ",
   "company": "아이티엠반도체",
