@@ -1,5 +1,89 @@
 [
  {
+  "rcpNo": "20261223900339",
+  "market": "KOSDAQ",
+  "company": "유니테스트",
+  "report": "현금ㆍ현물배당결정",
+  "stockCode": null,
+  "at": "2026-12-23T05:27:00.000Z",
+  "category": "dividend",
+  "label": "배당",
+  "tone": "good",
+  "corrected": false
+ },
+ {
+  "rcpNo": "20261223000335",
+  "market": "KOSDAQ",
+  "company": "MSDI",
+  "report": "[기재정정]주요사항보고서(전환사채권발행결정)",
+  "stockCode": null,
+  "at": "2026-12-23T05:27:00.000Z",
+  "category": "bond",
+  "label": "전환사채 등",
+  "tone": "warn",
+  "corrected": true
+ },
+ {
+  "rcpNo": "20261223800366",
+  "market": "KOSPI",
+  "company": "코오롱",
+  "report": "단일판매ㆍ공급계약체결 (자회사의 주요경영사항)",
+  "stockCode": null,
+  "at": "2026-12-23T05:26:00.000Z",
+  "category": "contract",
+  "label": "공급계약",
+  "tone": "good",
+  "corrected": false
+ },
+ {
+  "rcpNo": "20261223800357",
+  "market": "KOSPI",
+  "company": "코오롱글로벌",
+  "report": "단일판매ㆍ공급계약체결",
+  "stockCode": null,
+  "at": "2026-12-23T05:23:00.000Z",
+  "category": "contract",
+  "label": "공급계약",
+  "tone": "good",
+  "corrected": false
+ },
+ {
+  "rcpNo": "20261223900319",
+  "market": "KOSDAQ",
+  "company": "쎄트렉아이",
+  "report": "[기재정정]단일판매ㆍ공급계약체결",
+  "stockCode": null,
+  "at": "2026-12-23T05:10:00.000Z",
+  "category": "contract",
+  "label": "공급계약",
+  "tone": "good",
+  "corrected": true
+ },
+ {
+  "rcpNo": "20261223900308",
+  "market": "KOSDAQ",
+  "company": "유니테스트",
+  "report": "[기재정정]주식소각결정",
+  "stockCode": null,
+  "at": "2026-12-23T05:06:00.000Z",
+  "category": "retire",
+  "label": "자사주 소각",
+  "tone": "good",
+  "corrected": true
+ },
+ {
+  "rcpNo": "20261223900311",
+  "market": "KOSDAQ",
+  "company": "멜콘",
+  "report": "단일판매ㆍ공급계약체결",
+  "stockCode": null,
+  "at": "2026-12-23T04:59:00.000Z",
+  "category": "contract",
+  "label": "공급계약",
+  "tone": "good",
+  "corrected": false
+ },
+ {
   "rcpNo": "20261223800179",
   "market": "KOSPI",
   "company": "씨에스윈드",
@@ -5590,29 +5674,5 @@
   "label": "자사주 소각",
   "tone": "good",
   "corrected": false
- },
- {
-  "rcpNo": "20261123900170",
-  "market": "KOSDAQ",
-  "company": "아인스팩씨엔에스",
-  "report": "단일판매ㆍ공급계약체결",
-  "stockCode": null,
-  "at": "2026-11-23T02:14:00.000Z",
-  "category": "contract",
-  "label": "공급계약",
-  "tone": "good",
-  "corrected": false
- },
- {
-  "rcpNo": "20261123800180",
-  "market": "KOSPI",
-  "company": "한국항공우주",
-  "report": "[기재정정]단일판매ㆍ공급계약체결",
-  "stockCode": null,
-  "at": "2026-11-23T02:12:00.000Z",
-  "category": "contract",
-  "label": "공급계약",
-  "tone": "good",
-  "corrected": true
  }
 ]
