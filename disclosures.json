@@ -1,5 +1,113 @@
 [
  {
+  "rcpNo": "20261223800179",
+  "market": "KOSPI",
+  "company": "씨에스윈드",
+  "report": "단일판매ㆍ공급계약체결(자율공시)",
+  "stockCode": null,
+  "at": "2026-12-23T01:59:00.000Z",
+  "category": "contract",
+  "label": "공급계약",
+  "tone": "good",
+  "corrected": false
+ },
+ {
+  "rcpNo": "20261223800173",
+  "market": "KOSPI",
+  "company": "선도전기",
+  "report": "단일판매ㆍ공급계약체결",
+  "stockCode": null,
+  "at": "2026-12-23T01:54:00.000Z",
+  "category": "contract",
+  "label": "공급계약",
+  "tone": "good",
+  "corrected": false
+ },
+ {
+  "rcpNo": "20261223800150",
+  "market": "KOSPI",
+  "company": "HJ중공업",
+  "report": "단일판매ㆍ공급계약체결",
+  "stockCode": null,
+  "at": "2026-12-23T01:48:00.000Z",
+  "category": "contract",
+  "label": "공급계약",
+  "tone": "good",
+  "corrected": false
+ },
+ {
+  "rcpNo": "20261223800170",
+  "market": "KOSPI",
+  "company": "유니드",
+  "report": "최대주주등소유주식변동신고서",
+  "stockCode": null,
+  "at": "2026-12-23T01:41:00.000Z",
+  "category": "insider",
+  "label": "임원·주요주주 지분",
+  "tone": "info",
+  "corrected": false
+ },
+ {
+  "rcpNo": "20261223900164",
+  "market": "KOSDAQ",
+  "company": "덕산테코피아",
+  "report": "주식소각결정",
+  "stockCode": null,
+  "at": "2026-12-23T01:33:00.000Z",
+  "category": "retire",
+  "label": "자사주 소각",
+  "tone": "good",
+  "corrected": false
+ },
+ {
+  "rcpNo": "20261223800162",
+  "market": "KOSPI",
+  "company": "휴니드테크놀러지스",
+  "report": "단일판매ㆍ공급계약체결",
+  "stockCode": null,
+  "at": "2026-12-23T01:33:00.000Z",
+  "category": "contract",
+  "label": "공급계약",
+  "tone": "good",
+  "corrected": false
+ },
+ {
+  "rcpNo": "20261223900113",
+  "market": "KOSDAQ",
+  "company": "제닉스로보틱스",
+  "report": "단일판매ㆍ공급계약체결",
+  "stockCode": null,
+  "at": "2026-12-23T00:48:00.000Z",
+  "category": "contract",
+  "label": "공급계약",
+  "tone": "good",
+  "corrected": false
+ },
+ {
+  "rcpNo": "20261223800114",
+  "market": "KOSPI",
+  "company": "계룡건설산업",
+  "report": "단일판매ㆍ공급계약체결",
+  "stockCode": null,
+  "at": "2026-12-23T00:45:00.000Z",
+  "category": "contract",
+  "label": "공급계약",
+  "tone": "good",
+  "corrected": false
+ },
+ {
+  "rcpNo": "20261223800117",
+  "market": "KOSPI",
+  "company": "카카오",
+  "report": "회사분할결정(종속회사의주요경영사항)",
+  "stockCode": null,
+  "at": "2026-12-23T00:33:00.000Z",
+  "category": "mna",
+  "label": "인수·합병",
+  "tone": "info",
+  "corrected": false
+ },
+ {
   "rcpNo": "20261222900981",
   "market": "KOSDAQ",
   "company": "YW",
@@ -5506,41 +5614,5 @@
   "label": "공급계약",
   "tone": "good",
   "corrected": true
- },
- {
-  "rcpNo": "20261123900157",
-  "market": "KOSDAQ",
-  "company": "메디콕스",
-  "report": "횡령ㆍ배임사실확인",
-  "stockCode": null,
-  "at": "2026-11-23T01:41:00.000Z",
-  "category": "risk",
-  "label": "거래정지·관리",
-  "tone": "warn",
-  "corrected": false
- },
- {
-  "rcpNo": "20261123900129",
-  "market": "KOSDAQ",
-  "company": "오브젠",
-  "report": "단일판매ㆍ공급계약체결",
-  "stockCode": null,
-  "at": "2026-11-23T01:12:00.000Z",
-  "category": "contract",
-  "label": "공급계약",
-  "tone": "good",
-  "corrected": false
- },
- {
-  "rcpNo": "20261123800132",
-  "market": "KOSPI",
-  "company": "대우건설",
-  "report": "단일판매ㆍ공급계약체결",
-  "stockCode": null,
-  "at": "2026-11-23T00:55:00.000Z",
-  "category": "contract",
-  "label": "공급계약",
-  "tone": "good",
-  "corrected": false
  }
 ]
