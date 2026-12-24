@@ -1,5 +1,17 @@
 [
  {
+  "rcpNo": "20261224800310",
+  "market": "KOSPI",
+  "company": "남광토건",
+  "report": "[기재정정]단일판매ㆍ공급계약체결",
+  "stockCode": null,
+  "at": "2026-12-24T05:36:00.000Z",
+  "category": "contract",
+  "label": "공급계약",
+  "tone": "good",
+  "corrected": true
+ },
+ {
   "rcpNo": "20261224800323",
   "market": "KOSPI",
   "company": "한화엔진",
@@ -5938,17 +5950,5 @@
   "label": "인수·합병",
   "tone": "info",
   "corrected": true
- },
- {
-  "rcpNo": "20261124900542",
-  "market": "KOSDAQ",
-  "company": "유니테스트",
-  "report": "단일판매ㆍ공급계약체결(자율공시)",
-  "stockCode": null,
-  "at": "2026-11-24T05:36:00.000Z",
-  "category": "contract",
-  "label": "공급계약",
-  "tone": "good",
-  "corrected": false
  }
 ]
