@@ -1,5 +1,41 @@
 [
  {
+  "rcpNo": "20261228900341",
+  "market": "KOSDAQ",
+  "company": "제일엠앤에스",
+  "report": "회생절차종결신청",
+  "stockCode": null,
+  "at": "2026-12-28T05:46:00.000Z",
+  "category": "risk",
+  "label": "거래정지·관리",
+  "tone": "warn",
+  "corrected": false
+ },
+ {
+  "rcpNo": "20261228000279",
+  "market": "KOSDAQ",
+  "company": "한국정보인증",
+  "report": "주요사항보고서(회사합병결정)",
+  "stockCode": null,
+  "at": "2026-12-28T05:43:00.000Z",
+  "category": "mna",
+  "label": "인수·합병",
+  "tone": "info",
+  "corrected": false
+ },
+ {
+  "rcpNo": "20261228900327",
+  "market": "KOSDAQ",
+  "company": "에스디시스템",
+  "report": "단일판매ㆍ공급계약체결",
+  "stockCode": null,
+  "at": "2026-12-28T05:38:00.000Z",
+  "category": "contract",
+  "label": "공급계약",
+  "tone": "good",
+  "corrected": false
+ },
+ {
   "rcpNo": "20261228900312",
   "market": "KOSDAQ",
   "company": "솔디펜스",
