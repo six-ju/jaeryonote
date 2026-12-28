@@ -1,5 +1,41 @@
 [
  {
+  "rcpNo": "20261228800117",
+  "market": "KOSPI",
+  "company": "차AI헬스케어",
+  "report": "[기재정정]단일판매ㆍ공급계약체결",
+  "stockCode": null,
+  "at": "2026-12-28T01:21:00.000Z",
+  "category": "contract",
+  "label": "공급계약",
+  "tone": "good",
+  "corrected": true
+ },
+ {
+  "rcpNo": "20261228800128",
+  "market": "KOSPI",
+  "company": "씨케이솔루션",
+  "report": "[기재정정]단일판매ㆍ공급계약체결",
+  "stockCode": null,
+  "at": "2026-12-28T01:20:00.000Z",
+  "category": "contract",
+  "label": "공급계약",
+  "tone": "good",
+  "corrected": true
+ },
+ {
+  "rcpNo": "20261228800116",
+  "market": "KOSPI",
+  "company": "디아이",
+  "report": "단일판매ㆍ공급계약체결(자율공시)",
+  "stockCode": null,
+  "at": "2026-12-28T01:17:00.000Z",
+  "category": "contract",
+  "label": "공급계약",
+  "tone": "good",
+  "corrected": false
+ },
+ {
   "rcpNo": "20261224900951",
   "market": "KOSDAQ",
   "company": "육일씨엔에쓰",
