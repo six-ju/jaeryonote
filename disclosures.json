@@ -1,5 +1,53 @@
 [
  {
+  "rcpNo": "20261229900555",
+  "market": "KOSDAQ",
+  "company": "마이크로디지탈",
+  "report": "[기재정정]횡령ㆍ배임혐의발생",
+  "stockCode": null,
+  "at": "2026-12-29T06:32:00.000Z",
+  "category": "risk",
+  "label": "거래정지·관리",
+  "tone": "warn",
+  "corrected": true
+ },
+ {
+  "rcpNo": "20261229900460",
+  "market": "KOSDAQ",
+  "company": "엘티씨",
+  "report": "최대주주변경을수반하는주식양수도계약체결",
+  "stockCode": null,
+  "at": "2026-12-29T06:24:00.000Z",
+  "category": "control",
+  "label": "최대주주 변경",
+  "tone": "info",
+  "corrected": false
+ },
+ {
+  "rcpNo": "20261229600502",
+  "market": "KONEX",
+  "company": "미래엔에듀파트너",
+  "report": "최대주주변경",
+  "stockCode": null,
+  "at": "2026-12-29T06:22:00.000Z",
+  "category": "control",
+  "label": "최대주주 변경",
+  "tone": "info",
+  "corrected": false
+ },
+ {
+  "rcpNo": "20261229900484",
+  "market": "KOSDAQ",
+  "company": "센서뷰",
+  "report": "단일판매ㆍ공급계약체결(자율공시)",
+  "stockCode": null,
+  "at": "2026-12-29T06:20:00.000Z",
+  "category": "contract",
+  "label": "공급계약",
+  "tone": "good",
+  "corrected": false
+ },
+ {
   "rcpNo": "20261229800255",
   "market": "KOSPI",
   "company": "CJ씨푸드",
