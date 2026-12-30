@@ -1,5 +1,65 @@
 [
  {
+  "rcpNo": "20261230800518",
+  "market": "KOSPI",
+  "company": "코스모화학",
+  "report": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+  "stockCode": null,
+  "at": "2026-12-30T05:49:00.000Z",
+  "category": "contract",
+  "label": "공급계약",
+  "tone": "good",
+  "corrected": true
+ },
+ {
+  "rcpNo": "20261230900454",
+  "market": "KOSDAQ",
+  "company": "예스티",
+  "report": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
+  "stockCode": null,
+  "at": "2026-12-30T05:48:00.000Z",
+  "category": "contract",
+  "label": "공급계약",
+  "tone": "good",
+  "corrected": true
+ },
+ {
+  "rcpNo": "20261230900483",
+  "market": "KOSDAQ",
+  "company": "에프알텍",
+  "report": "단일판매ㆍ공급계약체결",
+  "stockCode": null,
+  "at": "2026-12-30T05:47:00.000Z",
+  "category": "contract",
+  "label": "공급계약",
+  "tone": "good",
+  "corrected": false
+ },
+ {
+  "rcpNo": "20261230900465",
+  "market": "KOSDAQ",
+  "company": "썸에이지",
+  "report": "최대주주변경",
+  "stockCode": null,
+  "at": "2026-12-30T05:43:00.000Z",
+  "category": "control",
+  "label": "최대주주 변경",
+  "tone": "info",
+  "corrected": false
+ },
+ {
+  "rcpNo": "20261230900480",
+  "market": "KOSDAQ",
+  "company": "케이피항공산업",
+  "report": "유상증자결정(종속회사의주요경영사항)",
+  "stockCode": null,
+  "at": "2026-12-30T05:42:00.000Z",
+  "category": "rights",
+  "label": "유상증자",
+  "tone": "warn",
+  "corrected": false
+ },
+ {
   "rcpNo": "20261230900460",
   "market": "KOSDAQ",
   "company": "케이피항공산업",
