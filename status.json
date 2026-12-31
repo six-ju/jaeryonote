@@ -1,6 +1,8 @@
 {
- "lastRun": "2026-12-31T05:41:11.419Z",
- "errors": {},
+ "lastRun": "2026-12-31T05:52:41.869Z",
+ "errors": {
+  "dart": "fetch failed"
+ },
  "dart": {
   "at": "2026-12-31T05:41:11.419Z",
   "fetched": 36,
